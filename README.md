@@ -41,8 +41,10 @@ After installation, restart pi or run `/reload` inside an interactive session.
 
 ## Development
 
+Use Bun 1.5.0 for the built-in lint and formatting checks. Bun is not required to load the extension or run `npm test`.
+
 ```bash
-bun install
+bun install --frozen-lockfile
 bun run test
 bun run typecheck
 bun run check
