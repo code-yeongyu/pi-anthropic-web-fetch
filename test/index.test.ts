@@ -1,5 +1,6 @@
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import { afterEach, describe, expect, it, vi } from "vitest";
+
 import anthropicWebFetchExtension, { addAnthropicWebFetchToPayload, isAnthropicWebFetchEnabled } from "../src/index.js";
 
 const ENABLE_ENV = "PI_ANTHROPIC_WEB_FETCH";
